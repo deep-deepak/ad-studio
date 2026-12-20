@@ -187,3 +187,9 @@ export const STEPS = [
   { t: 'Launch', p: 'Go-live with tests, analytics, SEO and monitoring in place.', s: 'Launch day' },
   { t: 'Grow', p: 'Iterate on real usage data, add features, keep it fast.', s: 'Ongoing' },
 ];
+
+/** Live + screenshot first, then live only, then private builds; file order kept within each group. */
+const rank = (p: Project) => (p.url && p.shot ? 0 : p.url ? 1 : 2);
+export const ORDERED: Project[] = PROJECTS.map((p, i) => ({ p, i }))
+  .sort((a, b) => rank(a.p) - rank(b.p) || a.i - b.i)
+  .map(({ p }) => p);

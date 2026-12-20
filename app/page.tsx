@@ -1,4 +1,4 @@
-import { PROJECTS, SERVICES, STUDIO } from '@/data/projects';
+import { ORDERED, PROJECTS, SERVICES, STUDIO } from '@/data/projects';
 import Effects from '@/components/Effects';
 import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
@@ -9,7 +9,7 @@ import Contact from '@/components/Contact';
 import Split from '@/components/Split';
 
 export default function Home() {
-  const live = PROJECTS.filter((p) => p.url);
+  const live = ORDERED.filter((p) => p.url);
   const tech = Array.from(new Set(PROJECTS.flatMap((p) => p.stack.map((s) => s.replace(/\s[\d.v]+$/, '')))));
   const industries = new Set(PROJECTS.map((p) => p.cat)).size;
 
@@ -27,7 +27,7 @@ export default function Home() {
       <Effects />
       <Nav />
       <main id="top">
-        <Hero live={live} total={PROJECTS.length} />
+        <Hero live={live.filter((p) => p.shot)} total={PROJECTS.length} />
 
         <div className="marquee" aria-hidden="true">
           <div className="track">
@@ -45,7 +45,7 @@ export default function Home() {
               client systems behind a login.
             </p>
           </div>
-          <Work projects={PROJECTS} />
+          <Work projects={ORDERED} />
         </section>
 
         <section id="services" className="services">
