@@ -305,3 +305,11 @@ footer b{color:#fff;font-family:var(--display)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .services{background:#14141e;color:#f1f1f6}:root:not([data-theme=light]) .services .head h2{color:#f1f1f6}}
 :root[data-theme=dark] .marquee{background:#14141e;color:#f1f1f6}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .marquee{background:#14141e;color:#f1f1f6}}
+@media(max-width:480px){
+  #nav{gap:10px}
+  .theme{padding:2px;gap:0}
+  .theme button{width:32px;height:32px}
+  .theme svg{width:15px;height:15px}
+  .logo-top{font-size:18px}
+  .logo-tag{font-size:11px}
+}
