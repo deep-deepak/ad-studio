@@ -50,11 +50,29 @@ export default function Effects() {
         }),
       { threshold: 0.15, rootMargin: '0px 0px -40px 0px' },
     );
-    document.querySelectorAll('.split, .reveal').forEach((el, i) => {
-      if (el.classList.contains('reveal')) (el as HTMLElement).style.transitionDelay = `${Math.min(i, 4) * 0.08}s`;
-      io.observe(el);
-    });
-    return () => io.disconnect();
+    const SEL = '.split:not(.in), .reveal:not(.in)';
+    const watch = (root: ParentNode) =>
+      root.querySelectorAll(SEL).forEach((el, i) => {
+        if (el.classList.contains('reveal')) (el as HTMLElement).style.transitionDelay = `${Math.min(i, 4) * 0.08}s`;
+        io.observe(el);
+      });
+    watch(document);
+
+    // Elements mounted later (hot reload, re-renders) must be watched too, or they stay hidden.
+    const mo = new MutationObserver((muts) =>
+      muts.forEach((m) =>
+        m.addedNodes.forEach((n) => {
+          if (!(n instanceof Element)) return;
+          if (n.matches(SEL)) io.observe(n);
+          watch(n);
+        }),
+      ),
+    );
+    mo.observe(document.body, { childList: true, subtree: true });
+    return () => {
+      io.disconnect();
+      mo.disconnect();
+    };
   }, [done]);
 
   // Progress bar, cursor, magnets.
