@@ -85,10 +85,10 @@ export const PROJECTS: Project[] = [
     stack: ['React 19', 'Framer Motion', 'Firebase', 'React Query'],
     url: 'https://uplevelit.com' },
 
-  { name: 'High Yield Rheumatology', cat: 'Platform', kind: 'app', color: '#be185d',
+  { name: 'High Yield Rheumatology', shot: '/shots/rheumatology.jpg', cat: 'Platform', kind: 'app', color: '#be185d',
     desc: 'Exam-prep platform for rheumatology: timed exams, progress tracking, subscription plans and admin console.',
     stack: ['React 19', 'Express 5', 'MongoDB', 'Stripe'],
-    url: null },
+    url: 'https://www.highyieldrheumatology.com' },
 
   { name: 'Dressing Life', shot: '/shots/dressing-life.jpg', cat: 'Commerce', kind: 'site', color: '#a16207',
     desc: 'Fashion store "Wear Your Story" with admin panel, order alerts, low-stock alerts and Razorpay checkout.',
