@@ -32,10 +32,13 @@ export default function Process() {
     <div className="steps" ref={ref}>
       <div className="line"><i ref={fill} /></div>
       {STEPS.map((s, i) => (
-        <div className={`step reveal${i < lit ? ' lit' : ''}`} key={s.t}>
-          <h3>{s.t}</h3>
-          <p>{s.p}</p>
-          <small>{s.s}</small>
+        <div className={`step${i < lit ? ' lit' : ''}`} key={s.t}>
+          {/* reveal lives on an inner node: React rewrites the outer className as `lit` changes */}
+          <div className="reveal">
+            <h3>{s.t}</h3>
+            <p>{s.p}</p>
+            <small>{s.s}</small>
+          </div>
         </div>
       ))}
     </div>
