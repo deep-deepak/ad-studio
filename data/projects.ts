@@ -55,10 +55,10 @@ export const PROJECTS: Project[] = [
     stack: ['Next.js 16', 'Express 5', 'MongoDB', 'Square', 'S3'],
     url: 'https://secure.thaloshq.com' },
 
-  { name: 'KinectCredit', cat: 'Platform', kind: 'dash', color: '#0e7490',
+  { name: 'KinectCredit', shot: '/shots/kinect-credit.jpg', cat: 'Platform', kind: 'dash', color: '#0e7490',
     desc: 'Lending platform with broker portal, risk and default analysis, cohort reports and P&L summaries. AWS with CI/CD.',
     stack: ['Next.js 16', 'NestJS', 'Prisma', 'PostgreSQL', 'AWS'],
-    url: null },
+    url: 'https://kinectcredit.com' },
 
   { name: 'Vantage Capital OS', cat: 'Dashboard', kind: 'dash', color: '#111827',
     desc: 'Private deal and investor platform: deal profitability ledger, capital deployed vs returned, investor statements and bonuses.',
