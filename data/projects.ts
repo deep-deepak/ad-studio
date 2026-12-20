@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
   { name: 'Orvo', shot: '/shots/orvo.jpg', cat: 'Healthcare', kind: 'dash', color: '#0f9d8a',
     desc: 'Full healthcare suite: EMR workspace, clinic hub, patient kiosk, doctor profiles, lab stack, billing, super-admin and analytics, all under one login.',
     stack: ['React 19', 'Next.js 16', 'Node', 'Socket.io', 'Agora', 'Drizzle'],
-    url: 'https://orvo.app', more: ['profile.orvo.app', 'dr.orvo.app', 'elabs.orvo.app'] },
+    url: 'https://dr.orvo.app', more: ['orvo.app', 'profile.orvo.app', 'elabs.orvo.app'] },
 
   { name: 'FollowMyBrand', shot: '/shots/followmybrand.jpg', cat: 'Website', kind: 'site', color: '#ff5b3a',
     desc: 'Marketing site for a social media agency: packages, lead capture, SEO-first pages and a small JSON-backed API.',
