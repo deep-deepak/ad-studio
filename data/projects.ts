@@ -130,10 +130,10 @@ export const PROJECTS: Project[] = [
     stack: ['React', 'Redux', 'Express', 'MongoDB'],
     url: null },
 
-  { name: 'Cardboard Cove Hunt', cat: 'Platform', kind: 'app', color: '#d97706',
+  { name: 'Cardboard Cove Hunt', shot: '/shots/cardboard-cove.jpg', cat: 'Platform', kind: 'app', color: '#d97706',
     desc: 'Live QR-code scavenger hunt: players scan checkpoints, scores update in real time.',
     stack: ['React', 'Framer Motion', 'Socket.io', 'MongoDB'],
-    url: null },
+    url: 'https://cardboardcovehunt-1.onrender.com' },
 
   { name: 'Penbook', cat: 'Platform', kind: 'app', color: '#6d28d9',
     desc: "Social reading and writing community: publish books, read members' work, follow writers.",
