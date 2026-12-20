@@ -70,10 +70,10 @@ export const PROJECTS: Project[] = [
     stack: ['Next.js 16', 'PostgreSQL', 'Google Places', 'Azure'],
     url: null },
 
-  { name: 'BNBNET', cat: 'Platform', kind: 'dash', color: '#f59e0b',
+  { name: 'BNBNET', shot: '/shots/bnbnet.jpg', cat: 'Platform', kind: 'dash', color: '#f59e0b',
     desc: 'Estimate-to-invoice software for contractors: vendor estimates, approvals, job tracking and AI-assisted conversions.',
     stack: ['React 19', 'Vite', 'Express 5', 'MongoDB', 'OpenAI'],
-    url: null },
+    url: 'https://bnbnet.co' },
 
   { name: 'Rocket Rebates', cat: 'Platform', kind: 'site', color: '#ea580c',
     desc: 'Subscription platform that keeps energy consultants and installers on top of rebate programs and updates.',
