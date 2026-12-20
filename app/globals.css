@@ -290,3 +290,18 @@ footer b{color:#fff;font-family:var(--display)}
 .logo{display:flex;flex-direction:column;gap:3px;line-height:1}
 .logo-top{display:flex;align-items:center;gap:6px}
 .logo-tag{font:600 12px/1 var(--body);opacity:.8;letter-spacing:.01em;white-space:nowrap;padding-left:2px}
+/* theme switcher */
+.theme{display:flex;gap:2px;padding:3px;border-radius:999px;border:1.5px solid color-mix(in srgb,currentColor 30%,transparent)}
+.theme button{display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:inherit;cursor:pointer;opacity:.7;transition:background .3s,color .3s,opacity .3s}
+.theme button:hover{opacity:1}
+.theme button[aria-checked=true]{background:currentColor;opacity:1}
+.theme button[aria-checked=true] svg{stroke:var(--blue)}
+#nav.solid .theme button[aria-checked=true] svg{stroke:var(--bg)}
+.theme svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:820px){.theme{margin-left:auto}}
+/* dark theme polish */
+:root[data-theme=dark] .services{background:#14141e;color:#f1f1f6}
+:root[data-theme=dark] .services .head h2{color:#f1f1f6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .services{background:#14141e;color:#f1f1f6}:root:not([data-theme=light]) .services .head h2{color:#f1f1f6}}
+:root[data-theme=dark] .marquee{background:#14141e;color:#f1f1f6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .marquee{background:#14141e;color:#f1f1f6}}

@@ -1,4 +1,4 @@
-import type { ElementType } from 'react';
+import { Fragment, type ElementType } from 'react';
 
 /** Splits text into words that slide up one after another when `.in` is added. */
 export default function Split({
@@ -16,10 +16,12 @@ export default function Split({
   return (
     <Tag className={`split ${className}`} id={id} aria-label={text}>
       {words.map((w, i) => (
-        <span className="w" key={i} aria-hidden="true">
-          <span style={{ transitionDelay: `${i * 0.08}s` }}>{w}</span>
+        <Fragment key={i}>
+          <span className="w" aria-hidden="true">
+            <span style={{ transitionDelay: `${i * 0.08}s` }}>{w}</span>
+          </span>
           {i < words.length - 1 ? ' ' : ''}
-        </span>
+        </Fragment>
       ))}
     </Tag>
   );
