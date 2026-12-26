@@ -218,4 +218,16 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Avikunj M.',
     meta: 'Website client · via email',
   },
+  {
+    quote:
+      'AD Studio built websites for both of our businesses, KD Shopfronts & Shutters and KPI Shopfitter. They understood our services quickly and turned them into clean, fast sites that are easy for customers to find and contact us through. Communication was clear throughout and they delivered on time. Happy to recommend them.',
+    name: 'Anmol Madan',
+    meta: 'KD Shopfronts & Shutters · KPI Shopfitter',
+  },
+  {
+    quote:
+      "AD Studio designed and built our new Gavan Graham website along with a custom admin panel, so our team can update products, services and blogs ourselves. They took the time to understand our industry, kept us updated at every step, and delivered a professional site we're proud to share with customers.",
+    name: 'Ajit Jaryal',
+    meta: 'Gavan Graham',
+  },
 ];
