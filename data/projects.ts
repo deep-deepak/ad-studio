@@ -25,8 +25,14 @@ export const STUDIO = {
   name: 'AD Studio',
   tagline: 'Design. Develop. Deliver.',
   email: 'Abhishektripathi842@gmail.com',
-  phone: '+91 62848 51708',
+  phone: '+91 73888 73065',
   location: 'India · working worldwide',
+  founder: {
+    name: 'Abhishek Tripathi',
+    role: 'Founder (Project Manager)',
+    photo: '/founder.jpg',
+    bio: 'Abhishek runs every AD Studio project personally, from the first call and scope to design reviews, weekly demos and launch day. One point of contact, start to finish.',
+  },
 };
 
 export const PROJECTS: Project[] = [

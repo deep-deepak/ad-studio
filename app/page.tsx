@@ -6,6 +6,7 @@ import Stats from '@/components/Stats';
 import Work from '@/components/Work';
 import Process from '@/components/Process';
 import Contact from '@/components/Contact';
+import Founder from '@/components/Founder';
 import Split from '@/components/Split';
 
 export default function Home() {
@@ -69,6 +70,8 @@ export default function Home() {
           </div>
           <Process />
         </section>
+
+        <Founder />
 
         <Contact />
       </main>

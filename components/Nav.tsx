@@ -7,6 +7,7 @@ const LINKS = [
   ['#work', 'Work'],
   ['#services', 'Services'],
   ['#process', 'Process'],
+  ['#founder', 'Founder'],
   ['#contact', 'Contact'],
 ];
 
