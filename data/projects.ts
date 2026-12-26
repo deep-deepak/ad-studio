@@ -199,3 +199,23 @@ const rank = (p: Project) => (p.url && p.shot ? 0 : p.url ? 1 : 2);
 export const ORDERED: Project[] = PROJECTS.map((p, i) => ({ p, i }))
   .sort((a, b) => rank(a.p) - rank(b.p) || a.i - b.i)
   .map(({ p }) => p);
+
+/* ============================================================
+   Testimonials: sirf asli clients ke words, unki permission ke saath.
+   Naya review aaye to yahan ek object jodo.
+   ============================================================ */
+export interface Testimonial {
+  quote: string;
+  name: string;
+  /** Short line under the name, e.g. company or project type. */
+  meta: string;
+}
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    quote:
+      'I had a great experience working with your team. I am very satisfied with the quality of the work delivered, as assured during the discovery process. Final website definitely meets expectations which is way better than I expected, which shows how perfectly your team works and delivers real outcome within the given time frame. I would definitely like to work with your team for my future projects.',
+    name: 'Avikunj M.',
+    meta: 'Website client · via email',
+  },
+];

@@ -7,7 +7,9 @@ import Work from '@/components/Work';
 import Process from '@/components/Process';
 import Contact from '@/components/Contact';
 import Founder from '@/components/Founder';
+import Testimonials from '@/components/Testimonials';
 import Split from '@/components/Split';
+import Logo from '@/components/Logo';
 
 export default function Home() {
   const live = ORDERED.filter((p) => p.url);
@@ -49,6 +51,8 @@ export default function Home() {
           <Work projects={ORDERED} />
         </section>
 
+        <Testimonials />
+
         <section id="services" className="services">
           <div className="head">
             <Split text="What we do" />
@@ -77,7 +81,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <span><b>AD</b> Studio</span>
+        <span className="logo foot-logo"><Logo tagline={false} /></span>
         <span>{STUDIO.tagline}</span>
         <span>© {new Date().getFullYear()} AD Studio</span>
       </footer>

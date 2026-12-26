@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import ThemeToggle from './ThemeToggle';
+import Logo from './Logo';
 
 const LINKS = [
   ['#work', 'Work'],
@@ -39,9 +40,8 @@ export default function Nav() {
 
   return (
     <header id="nav" className={cls}>
-      <a href="#top" className="logo" onClick={() => setOpen(false)}>
-        <span className="logo-top"><b>AD</b> Studio</span>
-        <small className="logo-tag">Design. Develop. Deliver.</small>
+      <a href="#top" className="logo" aria-label="AD Studio, back to top" onClick={() => setOpen(false)}>
+        <Logo />
       </a>
       <nav id="menu">
         {LINKS.map(([href, label]) => (
