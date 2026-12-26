@@ -101,6 +101,11 @@ export const PROJECTS: Project[] = [
     stack: ['React 19', 'Zustand', 'Express', 'MongoDB', 'Razorpay'],
     url: 'https://dressing-life.vercel.app' },
 
+  { name: 'Snowgum', shot: '/shots/snowgum.jpg', cat: 'Commerce', kind: 'site', color: '#7a1f2b',
+    desc: 'Shopify storefront for an Australian travel and adventurewear brand: collections, club pricing, clearance and seasonal sale campaigns.',
+    stack: ['Shopify', 'Liquid', 'JavaScript'],
+    url: 'https://snowgum.com.au/collections/mens-shirts' },
+
   { name: 'Gavan Graham', shot: '/shots/gavan-graham.jpg', cat: 'Website', kind: 'site', color: '#0f766e',
     desc: 'Corporate site with a custom admin CMS for services, industries, customers and blogs.',
     stack: ['React 19', 'NestJS', 'TypeORM', 'PostgreSQL'],
